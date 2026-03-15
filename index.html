@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Harsh Prakash | Digital Creator & AI Product Builder</title>
+    <script src="https://kit.fontawesome.com/your-code.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  </head>
+  <body>
+    <div class="cursor-glow" id="cursor-glow"></div>
+
+    <header id="header">
+      <div class="container nav">
+        <a href="#" class="logo">PD <span class="glow-text">HARSH</span> WEB | AI</a>
+        <ul class="nav-links">
+          <li><a href="#work-with-me" class="btn-hire">Hire Me</a></li>
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#portfolio">Work</a></li>
+          <li><a href="#blog">Blog</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="contact-number">
+          <i class="fas fa-phone-alt"></i> 8532042162
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero Section -->
+      <section id="hero" class="hero">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="container hero-grid">
+          <div class="hero-content reveal">
+            <h1>Building Modern <span class="glow-text">Websites</span>, Stunning Designs & AI Powered <span class="glow-text">Ads</span></h1>
+            <p>I help startups and creators build powerful digital presence through websites, design and AI marketing.</p>
+            <div class="hero-btns">
+              <a href="#portfolio" class="btn btn-primary">View My Work</a>
+              <a href="#contact" class="btn btn-secondary">Contact Me</a>
+            </div>
+          </div>
+          <div class="hero-image reveal" style="transition-delay: 0.2s;">
+            <img src="/images/hero.png" alt="Futuristic Workspace" class="float">
+          </div>
+        </div>
+        
+        <!-- Profile Section at bottom of hero -->
+        <div class="hero-profile reveal">
+          <div class="profile-container">
+            <div class="profile-glow"></div>
+            <img src="/images/profile_final.png" alt="Harsh Profile" class="profile-img">
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills Section -->
+      <section id="skills" class="section">
+        <div class="container">
+          <div class="section-title reveal">
+            <h2>Core <span class="glow-text">Skills</span></h2>
+            <p>Crafting digital excellence with modern tools and AI innovation.</p>
+          </div>
+          <div class="skills-grid">
+            <div class="skill-card glass reveal">
+              <div class="skill-icon"><i class="fas fa-code"></i></div>
+              <h3>Website Builder</h3>
+              <p>Building modern and responsive websites for brands and creators including E-commerce, Portfolios, and Blogs.</p>
+            </div>
+            <div class="skill-card glass reveal" style="transition-delay: 0.1s;">
+              <div class="skill-icon"><i class="fas fa-magic"></i></div>
+              <h3>UI/UX Designer</h3>
+              <p>Designing clean user experiences and modern interfaces that prioritize usability and visual impact.</p>
+            </div>
+            <div class="skill-card glass reveal" style="transition-delay: 0.2s;">
+              <div class="skill-icon"><i class="fas fa-pen-nib"></i></div>
+              <h3>Graphic Designer</h3>
+              <p>Creating modern graphics for brands, social media and marketing with a futuristic touch.</p>
+            </div>
+            <div class="skill-card glass reveal" style="transition-delay: 0.3s;">
+              <div class="skill-icon"><i class="fas fa-robot"></i></div>
+              <h3>AI Ads Creator</h3>
+              <p>Generating high converting AI-powered product advertisements for modern brands and startups.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Portfolio Section -->
+      <section id="portfolio" class="section">
+        <div class="container">
+          <div class="section-title reveal">
+            <h2>Selected <span class="glow-text">Work</span></h2>
+            <p>A showcase of websites, designs, and AI experiments.</p>
+          </div>
+          
+          <div class="portfolio-filters reveal">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="website">Websites</button>
+            <button class="filter-btn" data-filter="uiux">UI/UX</button>
+            <button class="filter-btn" data-filter="graphics">Graphics</button>
+            <button class="filter-btn" data-filter="ai">AI Ads</button>
+          </div>
+
+          <div class="portfolio-grid">
+            <!-- Website Projects -->
+            <div class="portfolio-item glass reveal" data-category="website">
+              <img src="/images/hero.png" alt="Shoe Brand E-commerce">
+              <div class="portfolio-overlay">
+                <span class="blog-tag">E-commerce</span>
+                <h3>Shoe Brand Store</h3>
+                <p>Modern e-commerce platform with seamless shopping experience.</p>
+                <a href="#" class="btn btn-secondary" style="padding: 0.4rem 1rem; font-size: 0.8rem;">View Demo Project</a>
+              </div>
+            </div>
+
+            <!-- UI UX Designs -->
+            <div class="portfolio-item glass reveal" data-category="uiux">
+              <img src="/images/ui_ux.png" alt="Mobile App UI">
+              <div class="portfolio-overlay">
+                <span class="blog-tag">UI/UX Design</span>
+                <h3>Fintech App Interface</h3>
+                <p>Clean and intuitive dashboard for modern financial startups.</p>
+                <a href="#" class="btn btn-secondary" style="padding: 0.4rem 1rem; font-size: 0.8rem;">View Mockup</a>
+              </div>
+            </div>
+
+            <!-- Graphic Designs -->
+            <div class="portfolio-item glass reveal" data-category="graphics">
+              <img src="/images/graphics.png" alt="Brand Posters">
+              <div class="portfolio-overlay">
+                <span class="blog-tag">Graphic Design</span>
+                <h3>Startup Branding Kit</h3>
+                <p>Neon-infused brand identity and marketing assets.</p>
+                <a href="#" class="btn btn-secondary" style="padding: 0.4rem 1rem; font-size: 0.8rem;">View Gallery</a>
+              </div>
+            </div>
+
+            <!-- AI Ads -->
+            <div class="portfolio-item glass reveal" data-category="ai">
+              <img src="/images/ai_ads.png" alt="AI Gadget Ad">
+              <div class="portfolio-overlay">
+                <span class="blog-tag">AI Advertisement</span>
+                <h3>Cinematic Gadget Ad</h3>
+                <p>High-converting AI visual for a tech product launch.</p>
+                <a href="#" class="btn btn-secondary" style="padding: 0.4rem 1rem; font-size: 0.8rem;">Watch Clip</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Blog Section -->
+      <section id="blog" class="section">
+        <div class="container">
+          <div class="section-title reveal">
+            <h2>From the <span class="glow-text">Blog</span></h2>
+            <p>Sharing insights on AI, design, and web development.</p>
+          </div>
+          <div class="skills-grid">
+            <!-- Blog 1 -->
+            <div class="blog-card glass reveal">
+              <div class="blog-image">
+                <img src="/images/blog1.png" alt="Future of AI in Business">
+              </div>
+              <span class="blog-tag">AI / Strategy</span>
+              <h3>Future of AI in Business</h3>
+              <p>How artificial intelligence helps small businesses automate tasks and grow faster.</p>
+              <a href="blog-ai-business.html" class="btn-read-more">Read More <i class="fas fa-arrow-right"></i></a>
+            </div>
+
+            <!-- Blog 2 -->
+            <div class="blog-card glass reveal" style="transition-delay: 0.1s;">
+              <div class="blog-image">
+                <img src="/images/blog2.png" alt="Website Design Trends 2026">
+              </div>
+              <span class="blog-tag">Design</span>
+              <h3>Website Design Trends 2026</h3>
+              <p>Explore the latest website design trends shaping the future of digital experiences.</p>
+              <a href="blog-design-trends.html" class="btn-read-more">Read More <i class="fas fa-arrow-right"></i></a>
+            </div>
+
+            <!-- Blog 3 -->
+            <div class="blog-card glass reveal" style="transition-delay: 0.2s;">
+              <div class="blog-image">
+                <img src="/images/blog3.png" alt="Starting AI Marketing">
+              </div>
+              <span class="blog-tag">Marketing</span>
+              <h3>How Startups Use AI Marketing</h3>
+              <p>Learn how AI-powered ads improve marketing performance and boost product sales.</p>
+              <a href="blog-ai-ads.html" class="btn-read-more">Read More <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Work With Me Section -->
+      <section id="work-with-me" class="section work-with-me-bg">
+        <div class="container">
+          <div class="section-title reveal">
+            <h2>Work <span class="glow-text">With Me</span></h2>
+            <p>Get a free consultation for your website, design, or AI marketing project.</p>
+          </div>
+          
+          <div class="pricing-grid">
+            <!-- Card 1: Free Consultation -->
+            <div class="pricing-card glass reveal">
+              <div class="card-icon">
+                <i class="fas fa-comment-dots"></i>
+              </div>
+              <h3>Free Consultation</h3>
+              <p>Not sure where to start? Message me and get a free idea for your website, design, or AI marketing project.</p>
+              
+              <div class="contact-methods">
+                <div class="method">
+                  <i class="fas fa-envelope"></i>
+                  <span>harshprakash972@gmail.com</span>
+                </div>
+                <div class="method">
+                  <i class="fab fa-whatsapp"></i>
+                  <span>8532042162</span>
+                </div>
+              </div>
+              
+              <div class="card-buttons">
+                <a href="mailto:harshprakash972@gmail.com" class="btn btn-primary">
+                  <i class="fas fa-paper-plane"></i> Send Email
+                </a>
+                <a href="https://wa.me/918532042162" target="_blank" class="btn btn-secondary">
+                  <i class="fab fa-whatsapp"></i> WhatsApp Message
+                </a>
+              </div>
+            </div>
+
+            <!-- Card 2: Start a Project -->
+            <div class="pricing-card glass reveal highlight-card" style="transition-delay: 0.1s;">
+              <div class="card-icon">
+                <i class="fas fa-rocket"></i>
+              </div>
+              <h3>Start a Project</h3>
+              <p>Need a professional website, UI/UX design, graphics, or AI ads? I help startups and businesses build modern digital experiences.</p>
+              
+              <ul class="services-list">
+                <li><i class="fas fa-check-circle"></i> Website Development</li>
+                <li><i class="fas fa-check-circle"></i> UI/UX Design</li>
+                <li><i class="fas fa-check-circle"></i> Graphic Design</li>
+                <li><i class="fas fa-check-circle"></i> AI Product Ads</li>
+              </ul>
+              
+              <div class="card-buttons">
+                <a href="mailto:harshprakash972@gmail.com" class="btn btn-primary">
+                  <i class="fas fa-envelope"></i> Email Me
+                </a>
+                <a href="https://wa.me/918532042162" target="_blank" class="btn btn-secondary">
+                  <i class="fab fa-whatsapp"></i> WhatsApp Me
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section id="contact" class="section">
+        <div class="container glass contact-form reveal">
+          <div class="contact-grid">
+            <div class="contact-info">
+              <h3>Let's build something <span class="glow-text">amazing</span> together.</h3>
+              <p>Have a project in mind? Reach out and let's discuss how we can bring your vision to life.</p>
+              <div class="social-links">
+                <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-linkedin"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-github"></i></a>
+              </div>
+            </div>
+            <form id="contact-form">
+              <div class="form-group">
+                <label for="name">Name</label>
+                <input type="text" id="name" placeholder="John Doe" required>
+              </div>
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" placeholder="john@example.com" required>
+              </div>
+              <div class="form-group">
+                <label for="idea">Project Idea</label>
+                <textarea id="idea" rows="4" placeholder="Tell me about your vision..."></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer style="padding: 2rem 0; border-top: 1px solid var(--glass-border); text-align: center;">
+      <div class="container">
+        <p style="color: var(--text-secondary); font-size: 0.9rem;">&copy; 2026 Harsh Prakash. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
